@@ -1,4 +1,8 @@
-.vscode/
 build/
+
+.vscode/
+.venv/
+
+*.csv
 *.png
 !*/image/readme/*.png
